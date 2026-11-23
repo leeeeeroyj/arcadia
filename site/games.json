@@ -115,5 +115,19 @@
     "hiKey": "overtone-hi",
     "attract": true,
     "loop": true
+  },
+  {
+    "slug": "storm-wizard",
+    "title": "Storm Wizard",
+    "tagline": "Type the answer. Strike the hail.",
+    "accent": "#ffe36e",
+    "font": "\"Pirata One\", \"Jacquard 24\", serif",
+    "inputs": [
+      "keys",
+      "pad"
+    ],
+    "hiKey": "storm-wizard-hi",
+    "attract": false,
+    "loop": false
   }
 ]

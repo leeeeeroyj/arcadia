@@ -36,6 +36,7 @@ A living room for a collection of original browser games: an old TV and a consol
 | [Pro Racer Z](https://leeeeeroyj.github.io/pro-racer-z/) | Hover racing on the rooftops of a neon city. | Keyboard, controller |
 | [Heroic Crusader](https://leeeeeroyj.github.io/heroic-crusader/) | Four beacons. One squire. The Gloam. | Keyboard, controller |
 | [Overtone](https://leeeeeroyj.github.io/overtone/) | A shooter that keeps time. | Keyboard, controller, touch |
+| [Storm Wizard](https://leeeeeroyj.github.io/storm-wizard/) | Type the answer. Strike the hail. | Keyboard, controller |
 
 Each game is its own repository and GitHub Pages site. Arcadia links to them and lives beside them at `/arcadia/`.
 
