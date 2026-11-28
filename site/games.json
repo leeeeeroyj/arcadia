@@ -129,5 +129,20 @@
     "hiKey": "storm-wizard-hi",
     "attract": false,
     "loop": false
+  },
+  {
+    "slug": "warlift",
+    "title": "Warlift",
+    "tagline": "Fly it in. Drop it. Take the ground.",
+    "accent": "#e8c35a",
+    "font": "\"Black Ops One\", \"Saira Stencil One\", sans-serif",
+    "inputs": [
+      "keys",
+      "pad",
+      "touch"
+    ],
+    "hiKey": "warlift-hi",
+    "attract": true,
+    "loop": true
   }
 ]

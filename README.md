@@ -37,6 +37,7 @@ A living room for a collection of original browser games: an old TV and a consol
 | [Heroic Crusader](https://leeeeeroyj.github.io/heroic-crusader/) | Four beacons. One squire. The Gloam. | Keyboard, controller |
 | [Overtone](https://leeeeeroyj.github.io/overtone/) | A shooter that keeps time. | Keyboard, controller, touch |
 | [Storm Wizard](https://leeeeeroyj.github.io/storm-wizard/) | Type the answer. Strike the hail. | Keyboard, controller |
+| [Warlift](https://leeeeeroyj.github.io/warlift/) | Fly it in. Drop it. Take the ground. | Keyboard, controller, touch |
 
 Each game is its own repository and GitHub Pages site. Arcadia links to them and lives beside them at `/arcadia/`.
 
