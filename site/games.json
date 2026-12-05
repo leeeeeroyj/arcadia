@@ -144,5 +144,20 @@
     "hiKey": "warlift-hi",
     "attract": true,
     "loop": true
+  },
+  {
+    "slug": "overtone-2",
+    "title": "Overtone 2",
+    "tagline": "Every enemy plays in the band.",
+    "accent": "#ff5b3a",
+    "font": "\"Michroma\", \"Courier New\", sans-serif",
+    "inputs": [
+      "keys",
+      "pad",
+      "touch"
+    ],
+    "hiKey": "overtone-2-hi",
+    "attract": true,
+    "loop": true
   }
 ]

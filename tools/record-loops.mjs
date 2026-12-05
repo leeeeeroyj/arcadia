@@ -38,6 +38,7 @@ const GAMES = {
   'heroic-crusader': { size: [416, 228], seed: 6 },
   overtone: { size: [416, 228], seed: 7 },
   warlift: { size: [416, 228], seed: 7 },
+  'overtone-2': { size: [416, 228], seed: 3 },
 };
 
 const waitFor = async (fn, ms = 30000) => {
