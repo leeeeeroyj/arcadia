@@ -159,5 +159,20 @@
     "hiKey": "warlift-hi",
     "attract": true,
     "loop": true
+  },
+  {
+    "slug": "hot-air-hopper",
+    "title": "Hot Air Hopper",
+    "tagline": "Take the fare. Ride the heat. Land it soft.",
+    "accent": "#ffb547",
+    "font": "\"Mochiy Pop One\", \"Arial Rounded MT Bold\", sans-serif",
+    "inputs": [
+      "keys",
+      "pad",
+      "touch"
+    ],
+    "hiKey": "hot-air-hopper-hi",
+    "attract": true,
+    "loop": true
   }
 ]

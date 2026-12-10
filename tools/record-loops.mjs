@@ -39,6 +39,7 @@ const GAMES = {
   overtone: { size: [416, 228], seed: 7 },
   warlift: { size: [416, 228], seed: 7 },
   'overtone-2': { size: [416, 228], seed: 3 },
+  'hot-air-hopper': { size: [416, 228], seed: 5 },
 };
 
 const waitFor = async (fn, ms = 30000) => {
