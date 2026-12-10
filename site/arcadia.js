@@ -38,11 +38,13 @@ const ringOffset = (i, s, n) => {
   return ((i - s + n + half) % n) - half;
 };
 
-/** A game's own colour and display font, as custom properties on `el`. */
+/**
+ * A game's own colour and display font, as custom properties on `el`. A game with no font of its own gets the
+ * default outright: left unset, a cartridge would inherit the selected game's font from the room around it.
+ */
 function brand(el, game) {
   el.style.setProperty('--accent', game.accent);
-  if (game.font) el.style.setProperty('--font-title', game.font);
-  else el.style.removeProperty('--font-title');
+  el.style.setProperty('--font-title', game.font ?? 'var(--font-marquee)');
   el.style.setProperty('--title-scale', game.fontScale ?? 1);
 }
 
